@@ -120,8 +120,8 @@ v03f/
 1.	Klona projektet
 
 ```bash
-git clone https://github.com/jxrxn/HFL25-2.git
-cd HFL25-2/v03f
+git clone https://github.com/jxrxn/yottaCalc.git
+cd yottaCalc
 ```
 
 2.	Installera beroenden
