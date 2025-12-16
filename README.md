@@ -98,7 +98,7 @@ Automatiskt efter systemtema, eller manuellt via AppBar-knappen.
 ## Struktur
 
 ```text
-v03f/
+yotta_calc/
  ├─ lib/
  │   ├─ main.dart
  │   ├─ calculator_screen.dart
